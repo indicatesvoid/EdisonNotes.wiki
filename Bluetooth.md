@@ -26,4 +26,4 @@ Bleno can also be used to turn the Edison into a small iBeacon [fairly simply.](
 #iOS caching
 iOS 8 automatically caches all services upon first connecting to a BLE device. Therefore, if you change your services/characteristics, you won't see the changes unless you reboot your phone.
 
-Consider implementing a software workaround for this in any iOS 8 apps such as the one [detailed here](http://stackoverflow.com/a/21530533/3923775).
+Consider implementing a software workaround for this in any iOS 8 apps, such as the one [detailed here](http://stackoverflow.com/a/21530533/3923775).
