@@ -20,3 +20,5 @@ Both addons have a good examples folder that show the API for creating services 
 The pros to this approach is that it is very extensible and low-level, allowing one to create exactly the services and characteristics needed for a given task rather than dealing with the multiple levels of abstraction provided by boards such as the RedBearLabs module (sending opcodes and data and parsing that data on the other end is not required, instead, you read/write directly to characteristics). You can also set up 'Notify' characteristics that send out a BLE message when a certain criteria is met, which can be subscribed to by your app.
 
 As an added bonus, it is super easy to set the broadcasting name of the bluetooth device via this method.
+
+Bleno can also be used to turn the Edison into a small iBeacon [fairly simply.](http://rexstjohn.com/lets-turn-intel-edison-into-an-ibeacon/)
