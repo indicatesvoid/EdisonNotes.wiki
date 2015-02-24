@@ -1,0 +1,13 @@
+1. Follow [this guide](http://www.codefoster.com/edison-setup/)
+2. If you wish to install other packages, such as vim, you'll need to setup an extra package repo for Yocto's package manager, opkg. See [the guide here](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html) for details.
+3. If you're like me and prefer vim, you'll need to create a .vimrc file in the home directory of the Edison and set it up with a few lines to make vim behave as expected:
+
+`syntax on
+set number
+set nocp
+set backspace=indent,eol,start`
+
+# Alternate linux distros
+The default linux distro for the Edison (Yocto) has the benefit and drawback of being incredibly basic and streamlined (it also has other weird caveats, such as only allocating 500mb to the root directory).
+
+If you're not a fan, it is [https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison](possible to install Debian on the Edison instead).
