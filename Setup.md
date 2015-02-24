@@ -2,10 +2,12 @@
 2. If you wish to install other packages, such as vim, you'll need to setup an extra package repo for Yocto's package manager, opkg. See [the guide here](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html) for details.
 3. If you're like me and prefer vim, you'll need to create a .vimrc file in the home directory of the Edison and set it up with a few lines to make vim behave as expected:
 
-`syntax on
-set number
-set nocp
-set backspace=indent,eol,start`
+    #fix arrow keys and backspace behavior
+    set nocp
+    set backspace=indent,eol,start`
+    #optional - enable syntax highlighting and line numbers by default
+    syntax on
+    set number
 
 # Alternate linux distros
 The default linux distro for the Edison (Yocto) has the benefit and drawback of being incredibly basic and streamlined (it also has other weird caveats, such as only allocating 500mb to the root directory).
