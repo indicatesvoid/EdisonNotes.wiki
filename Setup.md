@@ -14,4 +14,4 @@
 # Alternate linux distros
 The default linux distro for the Edison (Yocto) has the benefit and drawback of being incredibly basic and streamlined (it also has other weird caveats, such as only allocating 500mb to the root directory).
 
-If you're not a fan, it is [https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison](possible to install Debian on the Edison instead).
+If you're not a fan, it is possible to install Debian on the Edison instead. [https://learn.sparkfun.com/tutorials/loading-debian-ubilinux-on-the-edison](Guide here).
