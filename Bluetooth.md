@@ -22,3 +22,8 @@ The pros to this approach is that it is very extensible and low-level, allowing 
 As an added bonus, it is super easy to set the broadcasting name of the bluetooth device via this method.
 
 Bleno can also be used to turn the Edison into a small iBeacon [fairly simply.](http://rexstjohn.com/lets-turn-intel-edison-into-an-ibeacon/)
+
+#iOS caching
+iOS 8 automatically caches all services upon first connecting to a BLE device. Therefore, if you change your services/characteristics, you won't see the changes unless you reboot your phone.
+
+Consider implementing a software workaround for this in any iOS 8 apps such as the one [detailed here](http://stackoverflow.com/a/21530533/3923775).
