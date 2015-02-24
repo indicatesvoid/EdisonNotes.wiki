@@ -30,3 +30,4 @@ Consider implementing a software workaround for this in any iOS 8 apps, such as 
 
 # Useful links
 [Implementing a BLE device in Bleno](http://blog.cmgresearch.com/2014/05/18/raspberry-pi-btle-device/)
+[Some notes from Intel on implementing BLE support in C/C++](https://software.intel.com/en-us/articles/connecting-to-intel-edison-from-android-with-bluetooth-le-ble)
