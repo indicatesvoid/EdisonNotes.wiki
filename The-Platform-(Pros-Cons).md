@@ -20,3 +20,8 @@ However, for further iterations of prototypes that require a small footprint wit
 
 In short, for first-stage prototyping it is not the quickest or most powerful option, but it does offer a small form factor and low power draw, which make it enticing for further rounds of prototypes that move from 'works like' to 'looks like\works like'. This sentiment is echoed in [this review of the platform](http://blog.dimitridiakopoulos.com/2014/09/10/hands-on-intel-edison/).
 
+**Areas where it would shine**
+* High-powered connected wearables
+* Modular objects (one edison per module)
+* Scale (can be embedded in production)
+* Complex IoT objects where size is important
