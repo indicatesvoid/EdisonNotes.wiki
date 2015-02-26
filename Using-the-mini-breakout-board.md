@@ -8,3 +8,5 @@ The mini break out breaks out to 4 rows of 14 pins. There is no spacing between 
 
 It might also prove helpful to purchase [this GPIO breakout](https://www.sparkfun.com/products/13038) from sparkfun, which breaks out the board's power rails and GPIO pins into a more breadboard-friendly form factor and level shifts the Edison's 1.8v logic up to a more standard 3.3v logic.
 
+There is also [a bidirectional level shifter](http://sfe.io/p11771) sold by sparkfun that has been recommended for use with the Edison and can shift effectively between 1.8v and up to 5v in both directions (SPI safe, but will not work with i2c). If i2c is needed, [Adafruit sells a level shifter](http://www.adafruit.com/products/757?&main_page=product_info&products_id=757) that will shift between 1.8v and up to 10v (but is a bit slower when it comes to fast data transmission).
+
