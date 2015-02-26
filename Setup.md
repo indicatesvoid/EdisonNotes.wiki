@@ -3,12 +3,22 @@
 3. If you're like me and prefer vim, you'll need to create a .vimrc file in the home directory of the Edison and set it up with a few lines to make vim behave as expected:
 
 ```
-    #fix arrow keys and backspace behavior
+    " fix arrow keys and backspace behavior
     set nocp
-    set backspace=indent,eol,start`
-    #optional - enable syntax highlighting and line numbers by default
+    set backspace=indent,eol,start
+    " OPTIONAL    
+    " enable syntax highlighting and line numbers by default
     syntax on
     set number
+    set ruler
+    " clearly show current mode at the bottom
+    set showmode
+    " auto-reload files changed outside vim
+    set autoread
+    " better multi-file support
+    set hidden
+    " replace annoying error sound with visual screen flash
+    set visualbell
 ```
 
 # Alternative linux distros
