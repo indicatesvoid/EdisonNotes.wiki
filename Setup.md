@@ -21,6 +21,8 @@
     set visualbell
 ```
 
+There's a great premade .vimrc file [on github here](https://github.com/skwp/dotfiles/blob/master/vimrc), and a general vimrc configuration guide [here](http://items.sjbach.com/319/configuring-vim-right).
+
 # Alternative linux distros
 The default linux distro for the Edison (Yocto) has the benefit and drawback of being incredibly basic and streamlined (it also has other weird caveats, such as only allocating 500mb to the root directory).
 
