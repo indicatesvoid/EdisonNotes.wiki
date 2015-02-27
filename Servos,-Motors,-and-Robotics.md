@@ -22,3 +22,5 @@ This will require an external power source for the motors.
 
 # Robot Chassis
 These are easily findable if you google them. [Sparkfun sells one](https://www.sparkfun.com/products/12866) for about $15, and [Makershed sells](http://www.makershed.com/products/2wd-arduino-compatible-mobile-platform) a more expensive but also beefier looking one for about $40. Both come complete with two DC motors, wheels, and a mounting chassis for your microcontroller of choice
+
+And then, there's always [this ridiculous piece of work](http://www.trossenrobotics.com/HR-OS1).
